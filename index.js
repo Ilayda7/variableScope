@@ -1,0 +1,15 @@
+// where a variable is recognized and accessible (local vs global)
+
+let x = 3;
+
+function function1(){ // functions cant see inside of others
+    let x = 1;
+    console.log(x);
+}
+
+function function2(){
+    let x = 2;
+    console.log(x);
+}
+
+function1();
